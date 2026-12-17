@@ -69,8 +69,12 @@ o	When both inputs are the same, the motor stops.<br>
 
 # EXPECTED OUTPUT:
 ### Schematic diagram
+<img width="835" height="525" alt="image" src="https://github.com/user-attachments/assets/6a076a14-a7ac-49d5-83a5-ab4442ab62ed" />
+
  
 ### Layout diagram
+<img width="1277" height="658" alt="image" src="https://github.com/user-attachments/assets/dbd448a1-21f8-46e3-8257-1a6e111b20ea" />
+
  
 # RESULT:
 Thus, the schematic and PCB layout for the L298 2A Motor Driver Circuit has been successfully designed using Eagle software.
